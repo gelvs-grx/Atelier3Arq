@@ -76,32 +76,80 @@ function show_submenu_list(submenu_list_element) {
 /**** FUNCION PARA OCULTAR SUBMENU TOPBAR ****/
 
 function hide_submenu_list(submenu_list_element) {
-  let submenu_list_visible = submenu_list_element.is(":visible");
   let toggle_submenu_button = submenu_list_element.prev();
   let toggle_submenu_icon = toggle_submenu_button.children();
 
-  if (
-    GBL_status_submenu_clicked == false &&
-    submenu_list_visible == true &&
-    GBL_status_submenulist_entered == false
-  ) {
-    submenu_list_element.addClass("display-none");
+  submenu_list_element.addClass("display-none");
 
-    setTimeout(() => {
-      submenu_list_element.removeClass("display-grid");
-      submenu_list_element.removeClass("grid-row-1");
-    }, 500);
+  setTimeout(() => {
+    submenu_list_element.removeClass("display-grid");
+    submenu_list_element.removeClass("grid-row-1");
+  }, 500);
 
-    toggle_submenu_icon.addClass("fa-chevron-down");
-    toggle_submenu_icon.removeClass("fa-chevron-up");
+  toggle_submenu_icon.addClass("fa-chevron-down");
+  toggle_submenu_icon.removeClass("fa-chevron-up");
 
-    toggle_submenu_icon.addClass("animation-rotation");
+  toggle_submenu_icon.addClass("animation-rotation");
 
-    setTimeout(() => {
-      toggle_submenu_icon.remove("animation-rotation");
-    }, 500);
-  }
+  setTimeout(() => {
+    toggle_submenu_icon.remove("animation-rotation");
+  }, 500);
 }
+
+/**** FUNCION DINAMICA - OCULTAR DINAMICAMENTE EL SUBMENU LIST MEDIANTE EVENTOS MOUSEENTER, MOUSELEAVE Y CLICK ****/
+
+var hide_topbar_submenu_list = function () {
+  var timeout = null;
+
+  var clear_time_out = function () {
+    clearTimeout(timeout);
+    timeout = null;
+  };
+
+  $(CLASS_topnav_submenu)
+    // EVENTO: CUANDO SALE EL MOUSE - TOP NAVIGATION SUBMENU
+    .on("mouseleave", function () {
+      let navtop_submenu = $(this);
+      let submenu_list = navtop_submenu.children().last();
+      let submenu_list_visible = submenu_list.is(":visible");
+
+      clear_time_out();
+
+      if (submenu_list_visible === true) {
+        timeout = setTimeout(function () {
+          hide_submenu_list(submenu_list);
+          timeout = null;
+        }, 500);
+      }
+    })
+    // EVENTO: CUANDO SALE EL MOUSE - TOP NAVIGATION SUBMENU LIST
+    .on("mouseleave", CLASS_topnav_submenu_list, function () {
+      let submenu_list = $(this);
+      let submenu_list_visible = submenu_list.is(":visible");
+
+      clear_time_out();
+
+      if (submenu_list_visible === true) {
+        timeout = setTimeout(function () {
+          hide_submenu_list(submenu_list);
+          timeout = null;
+        }, 500);
+      }
+    })
+    // EVENTO: CUANDO ENTRA EL MOUSE - TOP NAVIGATION SUBMENU LIST
+    .on("mouseenter", CLASS_topnav_submenu_list, function () {
+      clear_time_out();
+    })
+    // EVENTO: CLICK A BOTON - TOOGLE ICON PARA ABRIR SUBMENU LIST TOP BAR NAV
+    .on("click", CLASS_togicn_submenu, function () {
+      let tooglesm_elem = $(this);
+      let submenu_list = tooglesm_elem.next();
+
+      clear_time_out();
+
+      toggle_submenu_topbar(submenu_list);
+    });
+};
 
 /**** FUNCION PARA MOSTRAR / OCULTAR MENU RESPONSIVO ****/
 

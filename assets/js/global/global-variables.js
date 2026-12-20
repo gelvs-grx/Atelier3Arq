@@ -7,16 +7,13 @@ VARIABLES Y ELEMENTOS DOM DECLARADOS - VERSIÓN 1.0
 /*****************************************
     VARIABLES GLOBALES PARA FUNCIONES
 *****************************************/
-
-var GBL_status_submenu_clicked = false;
-var GBL_status_submenulist_entered = false;
-
 var BOOL_web_loaded = false;
 
 /*****************************************
     NOMBRES DE ELEMENTOS HTML CREADOS
 *****************************************/
 
+var CLASS_togicn_menu = ".toggle-menu-button";
 var CLASS_topnav_submenu = ".navigation-top-submenu";
 var CLASS_topnav_submenu_list = ".navigation-top-submenu-list";
 var CLASS_togicn_submenu = ".toggle-submenu";
