@@ -58,17 +58,25 @@
 }
 
 .group-images-presentation .image-presentation-container:first-child img:hover {
-  transform: translateX(-1vh);
+  transform: translateX(-2vh);
   z-index: 2;
+}
+
+.group-images-presentation:has(.image-presentation-container:first-child img:hover) .image-presentation-container:last-child img {
+  transform: translateY(5vh);
+}
+
+.group-images-presentation .image-presentation-container:last-child img:hover {
+  transform: translateX(2vh) translateY(-14vh);
+}
+
+.group-images-presentation:has(.image-presentation-container:last-child img:hover) .image-presentation-container:first-child img {
+  transform: translateY(14vh);
 }
 
 .group-images-presentation:has(.image-presentation-container:first-child img:hover) .image-presentation-container:last-child img,
 .group-images-presentation:has(.image-presentation-container:last-child img:hover) .image-presentation-container:first-child img {
   filter: blur(2px) grayscale(100%);
-}
-
-.group-images-presentation .image-presentation-container:last-child img:hover {
-  transform: translateX(2vh);
 }
 
 .group-images-presentation .image-presentation-container {
