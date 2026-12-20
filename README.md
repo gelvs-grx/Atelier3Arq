@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Atelier3Arq - Arquitectura en Viña del Mar Chile
 # Diseño de página web - versión alpha 2.0
 
@@ -23,7 +22,3 @@ II. Esta versión incluye las siguientes funcionalidades:
 3. Funcionalidad de observadores para la carga de animaciones progresivas en la web.
 
 4. Diseño de transiciones y animaciones modernas para las diferentes secciones de la web.
-=======
-# Atelier3Arq
-Nuevo sitio web para la empresa de arquitectura Atelier3Arq en Viña del Mar Chile
->>>>>>> 9906853a02e9da8f8e90a87dab9343f5c34bb6cd
