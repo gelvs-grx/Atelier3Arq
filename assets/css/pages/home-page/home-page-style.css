@@ -11,7 +11,9 @@
     linear-gradient(rgba(45, 45, 45, 0.5)),
     url("../../../../media/wallpapers/pages/home-page/00-hero-home-templo-principal-iump.jpg");
   background-size: cover;
-  background-position: center;
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
   min-height: 600px;
   margin-top: -13.7rem;
 }
