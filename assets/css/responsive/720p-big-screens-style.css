@@ -11,9 +11,13 @@
 
   /* SECTION BACKGROUND */
 
-  .section-background-image {
+  .section-background-image.height-700 {
     margin-top: -12.1rem;
     min-height: 555px !important;
+  }
+
+  .section-background-image.height-400 {
+    min-height: 300px !important;
   }
 
   .section-background-text {

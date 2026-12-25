@@ -85,11 +85,21 @@
     grid-template-columns: 0.5fr 1fr;
   }
 
+  /**********************************************
+  =========CLASES CSS GLOBALES - ESTILOS=========
+  ***********************************************/
+
+  /* MAX WIDTH - ESTILOS */
+
+  .max-width-50 {
+    max-width: 80%;
+  }
+
   /****************************************
   =====COMPONENTES GLOBALES - ESTILOS=====
   ****************************************/
 
-  /* SECCION PRINCIPAL */
+  /* SECCION PRINCIPAL / CUSTOM SECTION */
 
   .custom-section .section-title {
     font-size: 1.4rem;
@@ -97,9 +107,13 @@
 
   /* SECTION BACKGROUND */
 
-  .section-background-image {
+  .section-background-image.height-700 {
     margin-top: -2rem;
     min-height: 600px !important;
+  }
+
+  .section-background-image.height-400 {
+    min-height: 300px !important;
   }
 
   .section-background-text {
@@ -182,15 +196,11 @@
     margin-top: 1rem;
   }
 
-  .group-images-presentation
-    .image-presentation-container
-    .image-1-presentation {
+  .group-images-presentation .image-presentation-container .image-1-presentation {
     max-width: 26%;
   }
 
-  .group-images-presentation
-    .image-presentation-container
-    .image-2-presentation {
+  .group-images-presentation .image-presentation-container .image-2-presentation {
     max-width: 25%;
   }
 
@@ -352,4 +362,5 @@
   .footer-copyright .section-subtitle {
     font-size: 0.55rem;
   }
+
 }

@@ -9,7 +9,7 @@
   =====COMPONENTES GLOBALES - ESTILOS=====
   ****************************************/
 
-  /* SECCION PRINCIPAL */
+  /* SECCION PRINCIPAL / CUSTOM SECTION */
 
   .custom-section .section-main-title {
     font-size: 3.5rem;
@@ -17,9 +17,14 @@
 
   /* SECTION BACKGROUND */
 
-  .section-background-image {
+  .section-background-image.height-700 {
     margin-top: -17rem;
     min-height: 1450px !important;
+  }
+
+  .section-background-image.height-400 {
+    min-height: 500px !important;
+    margin-top: -17rem;
   }
 
   .section-background-text {
@@ -27,6 +32,29 @@
     padding-left: 30rem;
     padding-right: 30rem;
     padding-bottom: 4rem;
+  }
+
+  /* FORMULARIO MODERNO */
+
+  .modern-form-control {
+    font-size: 1.2rem;
+  }
+
+  .modern-form-group label {
+    font-size: 1.3rem;
+  }
+
+  .modern-form-control::placeholder {
+    font-size: 1.2rem;
+  }
+
+  select.modern-form-control {
+    font-size: 1.2em;
+  }
+
+  .modern-form-group {
+    margin-top: 2.5rem;
+    margin-bottom: 2.5rem;
   }
 
   /* CARDS ITEMS */
@@ -95,7 +123,41 @@
     font-size: 1.3rem;
   }
 
+  /* GALERIA DE IMAGENES MODERNA VER. 1 */
+
+  .gallery-filter .filter-text {
+    font-size: 1.5rem;
+  }
+
+  .gallery-filter .filter-button {
+    font-size: 1.4rem;
+  }
+
+  .gallery-rows-block .gallery-image-description h4 {
+    font-size: 1.3rem;
+  }
+
+  .gallery-rows-block .gallery-image-container {
+    height: 700px;
+  }
+
+  .gallery-rows-block .gallery-row .gallery-column:nth-child(odd) .gallery-image-container {
+    height: 500px;
+  }
+
+  .gallery-rows-block .gallery-column:nth-child(odd) .gallery-subrow:nth-child(even) .gallery-image-container {
+    height: 390px !important;
+  }
+
   /********** ESTILOS GLOBALES **********/
+
+  /**********************************************
+  =========MAX WIDTH - ESTILOS=========
+  ***********************************************/
+
+  .max-width-50 {
+    max-width: 70%;
+  }
 
   /********************************************
   =========TAMAÑOS DE FUENTE - ESTILOS=========
@@ -148,6 +210,7 @@
 
   .navigation-top-submenu-list {
     margin-top: 23rem;
+    width: 21%;
   }
 
   /***********************************************
@@ -240,25 +303,13 @@
     margin-top: 1.4rem;
   }
 
-  .services-rows-container
-    .services-row:nth-child(odd)
-    .container-service-image:last-child
-    .service-image-description,
-  .services-rows-container
-    .services-row:nth-child(even)
-    .container-service-image:first-child
-    .service-image-description {
+  .services-rows-container .services-row:nth-child(odd) .container-service-image:last-child .service-image-description,
+  .services-rows-container .services-row:nth-child(even) .container-service-image:first-child .service-image-description {
     height: 92.3%;
   }
 
-  .services-rows-container
-    .services-row:nth-child(odd)
-    .container-service-image:first-child
-    .service-image-description,
-  .services-rows-container
-    .services-row:nth-child(even)
-    .container-service-image:last-child
-    .service-image-description {
+  .services-rows-container .services-row:nth-child(odd) .container-service-image:first-child .service-image-description,
+  .services-rows-container .services-row:nth-child(even) .container-service-image:last-child .service-image-description {
     height: 92.3%;
   }
 
@@ -290,9 +341,7 @@
     height: 600px;
   }
 
-  .proyects-rows-container
-    .proyects-row.column-template
-    .container-proyect-image {
+  .proyects-rows-container .proyects-row.column-template .container-proyect-image {
     height: 291px;
   }
 
@@ -306,9 +355,7 @@
     height: 94.8%;
   }
 
-  .proyects-rows-container
-    .proyects-row.column-template
-    .proyect-image-description {
+  .proyects-rows-container .proyects-row.column-template .proyect-image-description {
     width: 94.6%;
   }
 
@@ -317,21 +364,15 @@
     margin-inline-start: 2rem;
   }
 
-  .proyects-rows-container
-    .proyects-row.column-template
-    .proyect-image-description {
+  .proyects-rows-container .proyects-row.column-template .proyect-image-description {
     height: 94.5%;
   }
 
-  .proyects-rows-container
-    .proyects-row.column-template
-    .proyect-image-description {
+  .proyects-rows-container .proyects-row.column-template .proyect-image-description {
     height: 89.1%;
   }
 
-  .proyects-rows-container
-    .proyects-row.column-template
-    .container-proyect-image:last-child {
+  .proyects-rows-container .proyects-row.column-template .container-proyect-image:last-child {
     margin-top: 0.5rem;
   }
 

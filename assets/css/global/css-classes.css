@@ -171,6 +171,18 @@
   align-content: start;
 }
 
+.justify-content-center {
+  justify-content: center;
+}
+
+.justify-content-end {
+  justify-content: end;
+}
+
+.justify-content-start {
+  justify-content: start;
+}
+
 .flex-1-1-0 {
   flex: 1 1 0px;
 }
@@ -200,38 +212,6 @@
 .bg-gray-transparent-07 {
   background-color: rgba(255, 255, 244, 0.7);
   transition: all 0.5s;
-}
-
-/** CLASES - BOTONES **/
-
-.atelier-button {
-  border-radius: 1.5rem;
-  text-transform: uppercase;
-  text-decoration: none;
-  font-size: 0.6rem;
-  font-weight: 800;
-  text-align: center;
-  padding: 1rem 1.1rem 1rem 1.1rem;
-  transition: all 0.5s;
-}
-
-.primary-button {
-  background-color: #ff8200;
-  color: #000000;
-}
-
-.primary-button:hover {
-  color: #fff;
-}
-
-.secondary-button {
-  background-color: #000;
-  color: #fff;
-}
-
-.secondary-button:hover {
-  color: #000;
-  background-color: #ff8200;
 }
 
 /** CLASES - COLORES DE TEXTO **/
@@ -349,6 +329,23 @@
   margin-bottom: 3rem;
 }
 
+.mb-4 {
+  margin-bottom: 4rem;
+}
+
+.mb-5 {
+  margin-bottom: 5rem;
+}
+
+.mb-6 {
+  margin-bottom: 6rem;
+}
+
+.m-block-08 {
+  margin-block-start: 0.8em;
+  margin-block-end: 0.8em;
+}
+
 /** CLASES - PADDING CON RESPECTO AL CONTENEDOR **/
 
 .pt-1 {
@@ -389,4 +386,128 @@
 
 .pb-5 {
   padding-bottom: 5rem;
+}
+
+.pb-6 {
+  padding-bottom: 6rem;
+}
+
+.pb-7 {
+  padding-bottom: 7rem;
+}
+
+.pb-8 {
+  padding-bottom: 8rem;
+}
+
+.pr-1 {
+  padding-right: 1rem;
+}
+
+.pr-2 {
+  padding-right: 2rem;
+}
+
+.pr-3 {
+  padding-right: 3rem;
+}
+
+.pr-4 {
+  padding-right: 4rem;
+}
+
+.pr-5 {
+  padding-right: 5rem;
+}
+
+.pr-6 {
+  padding-right: 6rem;
+}
+
+.pr-7 {
+  padding-right: 7rem;
+}
+
+.pr-8 {
+  padding-right: 8rem;
+}
+
+.pl-1 {
+  padding-left: 1rem;
+}
+
+.pl-2 {
+  padding-left: 2rem;
+}
+
+.pl-3 {
+  padding-left: 3rem;
+}
+
+.pl-4 {
+  padding-left: 4rem;
+}
+
+.pl-5 {
+  padding-left: 5rem;
+}
+
+.pl-6 {
+  padding-left: 6rem;
+}
+
+.pl-7 {
+  padding-left: 7rem;
+}
+
+.pl-8 {
+  padding-left: 8rem;
+}
+
+.p-1 {
+  padding: 1rem;
+}
+
+.p-2 {
+  padding: 2rem;
+}
+
+.p-3 {
+  padding: 3rem;
+}
+
+.p-4 {
+  padding: 4rem;
+}
+
+.p-5 {
+  padding: 5rem;
+}
+
+.p-6 {
+  padding: 6rem;
+}
+
+.p-7 {
+  padding: 7rem;
+}
+
+.p-8 {
+  padding: 8rem;
+}
+
+/** CLASES - MAX-WIDTH **/
+
+.max-width-50 {
+  max-width: 50%;
+}
+
+/** CLASES PARA MOSTRAR U OCULTAR EN MÓVILES / DESKTOP */
+
+.mobiles-only-visible {
+  display: none !important;
+}
+
+.desktop-only-visible {
+  display: inherit;
 }

@@ -16,6 +16,313 @@ COMPONENTES GLOBALES HTML - VERSIÓN 1.0
 }
 
 /****************************************
+       BOTONES MODERNOS
+****************************************/
+
+.atelier-button {
+  border-radius: 1.5rem;
+  text-transform: uppercase;
+  text-decoration: none;
+  font-size: 0.6rem;
+  font-weight: 800;
+  text-align: center;
+  padding: 1rem 1.1rem 1rem 1.1rem;
+  transition: all 0.5s;
+}
+
+button.atelier-button {
+  border: none;
+}
+
+.primary-button {
+  background-color: #ff8200;
+  color: #000000;
+}
+
+.primary-button:hover {
+  color: #fff;
+}
+
+.secondary-button {
+  background-color: #000;
+  color: #fff;
+}
+
+.secondary-button:hover {
+  color: #000;
+  background-color: #ff8200;
+}
+
+/****************************************
+        FORMULARIO MODERNO
+****************************************/
+
+.modern-form-group {
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+
+.modern-form-group label {
+  display: inline-block;
+  margin-bottom: 0.6rem;
+  text-transform: uppercase;
+  font-size: 0.65rem;
+  font-weight: 700;
+}
+
+.modern-form-control {
+  border: none;
+  border-bottom: 0.1rem solid rgba(51, 51, 51, 0.6);
+  text-align: left;
+  font-weight: 300;
+  font-size: 0.9rem;
+  width: 100%;
+  border-radius: 0;
+  border-top-left-radius: 0.5rem;
+  border-top-right-radius: 0.5rem;
+  transition: all 0.5s;
+}
+
+.modern-form-control:focus {
+  outline-offset: 0px;
+  outline: none;
+}
+
+.modern-form-control::placeholder {
+  text-align: left;
+  font-weight: 300;
+  font-size: 0.75rem;
+  color: rgba(1, 1, 1, 0.6);
+}
+
+input.modern-form-control {
+  height: 40px;
+  padding-block: 0;
+  padding-inline: 0;
+}
+
+select.modern-form-control {
+  height: 42px;
+  padding-left: 0.5rem;
+  padding-top: 0.7rem;
+  font-size: 0.8rem;
+}
+
+select.modern-form-control option {
+  padding: 8px 12px;
+  border-radius: 4px;
+  color: #1e293b;
+  cursor: pointer;
+  transition: all 0.5s;
+}
+
+select,
+select::picker(select) {
+  appearance: base-select;
+}
+
+select.modern-form-control::picker(select) {
+  top: anchor(bottom);
+  left: anchor(left);
+  margin-top: 4px;
+  width: anchor-size(width);
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 6px;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+select.modern-form-control:hover {
+  background-color: #ff8200;
+  color: #fff;
+}
+
+select.modern-form-control:has(option:hover) {
+  background-color: #ff8200 !important;
+  color: #fff;
+}
+
+select.modern-form-control option:hover,
+select.modern-form-control option:focus {
+  background-color: #f7e1c9;
+  color: #2c2b2b;
+  font-weight: 600;
+}
+
+select.modern-form-control option:checked {
+  background-color: #ff8200;
+  color: #fff;
+  font-weight: 600;
+}
+
+select.modern-form-control::picker-icon {
+  content: "ˇ";
+  font-weight: 200;
+  color: #000000;
+  font-size: 2.5rem;
+  margin-left: auto;
+  padding: 0;
+  transform: rotate(360deg);
+  transition: transform 0.25s ease;
+}
+
+select.modern-form-control:open::picker-icon {
+  transform: rotate(180deg);
+  padding: 0.25rem;
+}
+
+/****************************************
+    GALERIA DE IMAGENES MODERNA VER. 1
+****************************************/
+
+.gallery-rows-block .gallery-row {
+  display: grid;
+  grid-template-areas: "column-1 column-2";
+  padding-top: 0.8rem;
+  gap: 0rem 0.8rem;
+  align-items: center;
+}
+
+.gallery-rows-block img {
+  border-radius: 0.55rem;
+  position: absolute;
+  left: 0;
+  top: 0;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  transition: all 0.5s;
+}
+
+.gallery-rows-block .gallery-image-container {
+  width: 100%;
+  height: 400px;
+  position: relative;
+  cursor: pointer;
+}
+
+.gallery-rows-block .gallery-image-description {
+  position: absolute;
+  bottom: 0;
+  color: #000000;
+  background-color: #fff;
+  padding: 0.18rem 1.25rem 0.18rem 1.25rem;
+  border-top-right-radius: 0.5rem;
+  border-bottom-left-radius: 0.5rem;
+  border-top: 0.01rem solid rgba(121, 121, 121, 0.2);
+  border-bottom: 0.01rem solid #fff;
+  border-right: 0.01rem solid rgba(121, 121, 121, 0.2);
+  margin-left: 0rem;
+}
+
+.gallery-rows-block .gallery-image-description h4 {
+  font-size: 0.65rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  margin-block-start: 0.8em;
+  margin-block-end: 0.5em;
+}
+
+.gallery-rows-block .gallery-subrow {
+  display: grid;
+  gap: 0rem 0.8rem;
+  padding: 0rem;
+  align-items: center;
+}
+
+.gallery-image-link {
+  text-decoration: none;
+  color: inherit;
+}
+
+.gallery-filter {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+  column-gap: 2rem;
+  align-items: center;
+  text-align: center;
+}
+
+.gallery-filter .filter-text {
+  text-transform: uppercase;
+  font-weight: 400;
+  font-size: 0.8rem;
+}
+
+.gallery-filter .filter-button {
+  text-transform: uppercase;
+  font-weight: 700;
+  font-size: 0.7rem;
+  cursor: pointer;
+}
+
+.gallery-filter .filter-button:hover {
+  color: #ff8200;
+  transition: all 0.5s;
+}
+
+.gallery-image-container:hover img,
+.gallery-image-container:hover .gallery-image-description {
+  box-shadow: 0px 0px 4px 1px rgb(255 130 0 / 80%);
+}
+
+.gallery-rows-block .gallery-row:nth-child(odd) {
+  grid-template-columns: 60% 40%;
+}
+
+.gallery-rows-block .gallery-row:nth-child(even) {
+  grid-template-columns: 40% 60%;
+}
+
+.gallery-rows-block .gallery-row:nth-child(odd) .gallery-column:first-child {
+  grid-area: column-1;
+}
+
+.gallery-rows-block .gallery-row:nth-child(odd) .gallery-column:last-child {
+  grid-area: column-2;
+}
+
+.gallery-rows-block .gallery-row:nth-child(even) .gallery-column:first-child {
+  grid-area: column-2;
+}
+
+.gallery-rows-block .gallery-row:nth-child(even) .gallery-column:last-child {
+  grid-area: column-1;
+}
+
+.gallery-rows-block .gallery-row .gallery-column:nth-child(odd) .gallery-subrow:first-child {
+  padding-bottom: 0.8rem;
+}
+
+.gallery-rows-block .gallery-row .gallery-column:nth-child(odd) .gallery-subrow:last-child {
+  padding-top: 0.8rem;
+}
+
+.gallery-rows-block .gallery-row .gallery-column:nth-child(even) .gallery-subrow:first-child {
+  padding-bottom: 0.8rem;
+}
+
+.gallery-rows-block .gallery-row .gallery-column:nth-child(odd) .gallery-image-container {
+  height: 250px;
+}
+
+.gallery-rows-block .gallery-column:nth-child(odd) .gallery-subrow:nth-child(odd) {
+  grid-template-columns: 1fr;
+}
+
+.gallery-rows-block .gallery-column:nth-child(odd) .gallery-subrow:nth-child(even) {
+  grid-template-columns: 1fr 1fr;
+}
+
+.gallery-rows-block .gallery-column:nth-child(odd) .gallery-subrow:nth-child(even) .gallery-image-container {
+  height: 290px;
+}
+
+/****************************************
             SECTION BACKGROUND
 ****************************************/
 
@@ -25,6 +332,22 @@ COMPONENTES GLOBALES HTML - VERSIÓN 1.0
   padding: 0rem !important;
   position: relative;
   margin-top: -13.2rem;
+}
+
+.section-background-image.height-100 {
+  min-height: 100px;
+}
+
+.section-background-image.height-150 {
+  min-height: 150px;
+}
+
+.section-background-image.height-200 {
+  min-height: 200px;
+}
+
+.section-background-image.height-250 {
+  min-height: 250px;
 }
 
 .section-background-image.height-300 {
@@ -69,7 +392,6 @@ COMPONENTES GLOBALES HTML - VERSIÓN 1.0
 }
 
 .section-background-content {
-  background: linear-gradient(0deg, rgb(0 0 0) 0%, rgb(255 255 255 / 10%) 100%);
   color: #fff;
   text-shadow: 1px 2px 0px #000000;
   z-index: 100;
@@ -81,6 +403,18 @@ COMPONENTES GLOBALES HTML - VERSIÓN 1.0
   flex-wrap: wrap;
   flex: 1 1 0px;
   transition: all 0.5s;
+}
+
+.section-background-content.black-gradient-level-100 {
+  background: linear-gradient(0deg, rgb(0 0 0) 0%, rgb(255 255 255 / 10%) 100%);
+}
+
+.section-background-content.black-gradient-level-80 {
+  background: linear-gradient(0deg, rgb(0 0 0 / 80%) 0%, rgb(255 255 255 / 10%) 100%);
+}
+
+.section-background-content.black-gradient-level-50 {
+  background: linear-gradient(0deg, rgb(0 0 0 / 50%) 0%, rgb(255 255 255 / 10%) 100%);
 }
 
 .section-background-text {
@@ -307,16 +641,12 @@ COMPONENTES GLOBALES HTML - VERSIÓN 1.0
   grid-area: column-1;
 }
 
-.services-info-template
-  .card-services:nth-child(odd)
-  .card-service-description {
+.services-info-template .card-services:nth-child(odd) .card-service-description {
   grid-area: column-1;
   text-align: left;
 }
 
-.services-info-template
-  .card-services:nth-child(even)
-  .card-service-description {
+.services-info-template .card-services:nth-child(even) .card-service-description {
   grid-area: column-2;
   text-align: right;
 }

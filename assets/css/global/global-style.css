@@ -21,6 +21,11 @@ footer {
   width: 100%;
 }
 
+input, textarea, select {
+  font-family: "Montserrat";
+  color: #000;
+}
+
 /****************************************
 ===========BODY HTML - ESTILOS===========
 ****************************************/
@@ -93,7 +98,6 @@ ul.header-info-list li:not(:first-child)::before {
 }
 
 .navigation-logo img {
-  content: url("../../../media/logos/logo-atelier-color-alt.svg");
   max-width: 75%;
   filter: brightness(0) invert(0);
   transition: all 0.5s;
@@ -197,6 +201,7 @@ a.toggle-submenu-parent:focus {
   position: absolute;
   background-color: #ffffff;
   margin-top: 19rem;
+  /* [PLANTILLA EN WORDPRESS] margin-top: 8.8rem; */
   margin-left: -1.5rem;
   color: #fff;
   width: 18%;
@@ -285,7 +290,6 @@ a.toggle-submenu-parent:focus {
 }
 
 .responsive-menu-image img {
-  content: url("../../../media/logos/logo-atelier-color-alt.svg");
   max-width: 40%;
   filter: brightness(0) invert(1);
   transition: all 0.5s;
@@ -488,7 +492,6 @@ footer .footer-blocks-section {
 }
 
 .footer-block .footer-logo-company img {
-  content: url("../../../media/logos/logo-atelier-color-alt.svg");
   max-width: 50%;
   transition: all 0.5s;
 }

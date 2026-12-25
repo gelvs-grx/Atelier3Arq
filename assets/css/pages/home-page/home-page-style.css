@@ -402,8 +402,8 @@
 /**===|| SECCIÓN # 7 : CLIENTES ||===**/
 
 .clients-section .clients-slider img {
-  content: url("../../../../media/logos/demos/logo-company-demo-1.png");
-  max-width: 80%;
+  max-width: 80% !important;
+  height: auto !important;
 }
 
 .tns-controls [aria-controls] {

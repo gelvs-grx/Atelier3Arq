@@ -46,14 +46,14 @@
     border-bottom: 0.65rem solid #303030;
   }
 
-  .mobile-layout > .header-website {
+  .mobile-layout>.header-website {
     position: relative;
     inset: auto;
     translate: none;
     z-index: 1000;
   }
 
-  .mobile-layout > .website-scroll {
+  .mobile-layout>.website-scroll {
     min-width: 0;
     min-height: 0;
     overflow-y: auto;
@@ -136,7 +136,7 @@
   =========TINY SLIDER - ESTILOS===========
   ****************************************/
 
-  .tns-nav > .tns-nav-active {
+  .tns-nav>.tns-nav-active {
     background: #ff8200;
   }
 
@@ -144,15 +144,30 @@
   =====COMPONENTES GLOBALES - ESTILOS=====
   ****************************************/
 
-  /* SECCION PRINCIPAL*/
+  /* SECCION PRINCIPAL / CUSTOM SECTION */
 
   .custom-section .section-description {
     display: none;
   }
 
+  .custom-section .section-main-message.pr-3 {
+    padding-right: revert-rule;
+    width: 100%;
+  }
+
+  /* CLASES Y ELEMENTOS PARA MÓVILES */
+
+  .mobiles-only-visible {
+    display: initial !important;
+  }
+
+  .desktop-only-visible {
+    display: none !important;
+  }
+
   /* SECTION BACKGROUND */
 
-  .section-background-image {
+  .section-background-image.height-700 {
     margin-top: 0rem;
     min-height: 700px !important;
   }
@@ -162,6 +177,25 @@
     padding-left: 1rem;
     padding-right: 1rem;
     padding-bottom: 2rem;
+  }
+
+  .section-background-image .mobiles-only-visible {
+    padding-left: 2rem;
+    align-content: flex-end;
+  }
+
+  /* FORMULARIO MODERNO */
+
+  form.modern-contact-form .display-grid.grid-column-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .modern-form-group label {
+    font-size: 0.8rem;
+  }
+
+  form.modern-contact-form button.atelier-button {
+    width: 100%;
   }
 
   /* CARDS ITEMS */
@@ -218,7 +252,7 @@
   }
 
   .card-services {
-    grid-template-areas: "row-1" "row-2" !important;
+    grid-template-areas: "row-1""row-2" !important;
     grid-template-rows: 1fr !important;
     grid-template-columns: auto !important;
   }
@@ -238,6 +272,74 @@
 
   .card-service-button {
     padding-top: 4rem;
+  }
+
+  /* GALERIA DE IMAGENES MODERNA VER. 1 */
+
+  .gallery-rows-block .gallery-row {
+    grid-template-areas: "column-mobile";
+  }
+
+  .gallery-rows-block .gallery-row {
+    grid-template-columns: 1fr !important;
+  }
+
+  .gallery-rows-block .gallery-column .gallery-subrow {
+    grid-template-columns: 1fr !important;
+    gap: 0.8rem;
+  }
+
+  .gallery-rows-block .gallery-row .gallery-column {
+    grid-area: auto !important;
+  }
+
+  .gallery-rows-block .gallery-image-container {
+    height: 250px !important;
+  }
+
+  .gallery-rows-block .gallery-row .gallery-column:last-child {
+    padding-top: 0.8rem;
+  }
+
+  .gallery-rows-block .gallery-image-description h4 {
+    font-size: 0.8rem;
+  }
+
+  .gallery-filter .filter-text {
+    font-size: 1rem;
+  }
+
+  .gallery-filter .filter-button {
+    font-size: 0.9rem;
+    border-radius: 1.5rem;
+    border: 0.1rem solid rgba(0, 0, 0, 0.5);
+    padding: 1rem 4rem 1rem 4rem;
+  }
+
+  .gallery-filter .filter-button:hover {
+    color: #fff;
+    background-color: #ff8200;
+    border-color: #ff8200;
+  }
+
+  .container-flex-row.justify-content-end:has(.gallery-filter) {
+    justify-content: center !important;
+    padding-bottom: 2rem;
+  }
+
+  .gallery-filter {
+    grid-template-columns: 1fr;
+    row-gap: 1rem;
+  }
+
+  /**********************************************
+  =========CLASES GLOBALES - ESTILOS=========
+  ***********************************************/
+
+  /* CLASES MAX WIDTH */
+
+  .max-width-50 {
+    max-width: 90%;
   }
 
   /***********************************************
