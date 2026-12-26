@@ -267,14 +267,17 @@ function aplly_gallery_filter(gallery_filter_button) {
   let class_selected = "filter-selected";
   let class_txtselected = ".filter-text-value";
   let value_selected = gallery_filter_button.html();
-
+  let list_element = gallery_filter_button.parent();
+  // ENCONTRAR EL ELEMENTO QUE ALMACENA Y MUESTRA EL TEXTO EL ITEM SELECCIONADO
   let txt_selected_elem = gallery_filter_button
     .parent()
     .prev()
     .find(class_txtselected);
-
+  // REMOVER A TODOS LOS ITEMS DE LA LISTA LA CLASE SELECTED
   $(CLASS_btnitem_gallery_filter).removeClass(class_selected);
   gallery_filter_button.addClass(class_selected);
-
+  // ACTUALIZAR EL TEXTO DEL FILTRO SELECCIONADO
   txt_selected_elem.html(value_selected);
+  // CERRAR LA LISTA DE FILTRO
+  toggle_gallery_filter(list_element);
 }
