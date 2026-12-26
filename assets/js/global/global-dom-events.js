@@ -35,4 +35,21 @@ $(document).ready(function () {
     toggle_responsive_menu();
   });
 
+  // EVENTO: CLICK A BOTON - TOOGLE ICON DEL FILTRO PARA GALERIA DE IMAGENES
+
+  $(CLASS_seldetzone_gallery_filter).on("click", function () {
+    var tooglezone_elem = $(this);
+    var filter_list_elem = tooglezone_elem.next();
+    var filtericon_list_elem = tooglezone_elem.children().last();
+    if (filtericon_list_elem.is(":visible")) {
+      toggle_gallery_filter(filter_list_elem);
+    }
+  });
+
+  // EVENTO: CLICK A BOTON - ELEMENTO DE LISTA DE FILTRO PARA GALERIA DE IMAGENES
+
+  $(CLASS_btnitem_gallery_filter).on("click", function () {
+    var tooglefgi_elem = $(this);
+    aplly_gallery_filter(tooglefgi_elem);
+  });
 });

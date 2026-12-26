@@ -305,31 +305,72 @@
     font-size: 0.8rem;
   }
 
-  .gallery-filter .filter-text {
+  /* FILTRO PARA GALERIA DE IMAGENES */
+
+  .gallery-filter {
+    grid-template-columns: 1fr;
+    row-gap: 0.3rem;
+  }
+
+  .gallery-filter .filter-selection-details {
+    grid-template-columns: 35% 45% 20%;
+    border-radius: 0.8rem;
+    padding-left: 1.1rem;
+    border: 0.1rem solid rgba(0, 0, 0, 0.3);
+  }
+
+  .gallery-filter .filter-selection-details h4 {
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+  }
+
+  .gallery-filter .filter-text-label {
     font-size: 1rem;
+  }
+
+  .gallery-filter .filter-text-value {
+    display: initial;
+    padding-top: 0.1rem;
+  }
+
+  .gallery-filter .filter-toggle-icon {
+    display: initial;
+  }
+
+  .gallery-filter .filter-selection-list {
+    grid-template-columns: 1fr;
+    text-align: left;
+    border-radius: 0.5rem;
+    border: 0.1rem solid rgba(0, 0, 0, 0.3);
+    background-color: #f9f9f9de;
   }
 
   .gallery-filter .filter-button {
     font-size: 0.9rem;
-    border-radius: 1.5rem;
-    border: 0.1rem solid rgba(0, 0, 0, 0.5);
-    padding: 1rem 4rem 1rem 4rem;
+    padding: 1rem 4rem 1rem 1rem;
+    border-bottom: 0.1rem solid rgb(0 0 0 / 11%);
   }
 
-  .gallery-filter .filter-button:hover {
-    color: #fff;
-    background-color: #ff8200;
-    border-color: #ff8200;
+  .gallery-filter .filter-button:last-child {
+    border-bottom: none;
   }
 
   .container-flex-row.justify-content-end:has(.gallery-filter) {
+    display: block;
     justify-content: center !important;
     padding-bottom: 2rem;
   }
 
-  .gallery-filter {
-    grid-template-columns: 1fr;
-    row-gap: 1rem;
+  .gallery-filter .filter-selection-list.display-grid {
+    animation: gradual-opacity-to-1-animation 0.5s;
+  }
+
+  .gallery-filter .filter-selection-list.display-none {
+    display: none;
+  } 
+
+  .gallery-filter .filter-selection-list.hide-list {
+    animation: gradual-opacity-to-0-animation 0.5s ease forwards;
   }
 
   /**********************************************

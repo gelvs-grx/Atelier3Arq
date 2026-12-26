@@ -230,6 +230,27 @@
 
 /** CLASES - TAMAÑOS DE TEXTO **/
 
+.block-title {
+  font-weight: 300;
+  font-size: 1.5rem;
+}
+
+.block-subtitle {
+  text-transform: uppercase;
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.block-subtitle text{
+  font-size: 0.7rem;
+}
+
+.block-description {
+  font-weight: 300;
+  font-size: 0.9rem;
+  word-wrap: normal;
+}
+
 .section-subtitle {
   text-transform: uppercase;
   font-size: 0.65rem;

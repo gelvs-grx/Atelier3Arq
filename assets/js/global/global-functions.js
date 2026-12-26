@@ -221,3 +221,60 @@ function toggle_responsive_submenu(submenu_list_element) {
     toggle_submenu_icon.remove("animation-rotation");
   }, 250);
 }
+
+/**** FUNCION PARA ABRIR / CERRAR LISTA DE FILTRO DE GALERIA DE IMAGENES ****/
+
+function toggle_gallery_filter(filter_list_element) {
+  let filter_list_visible = filter_list_element.is(":visible");
+  let toggle_filter_button = filter_list_element.prev();
+  let toggle_filter_icon = toggle_filter_button.children().last().children();
+
+  if (filter_list_visible === false) {
+    // MOSTRAR
+
+    filter_list_element.removeClass("hide-list");
+    filter_list_element.removeClass("display-none");
+    filter_list_element.addClass("display-grid");
+
+    toggle_filter_icon.removeClass("fa-chevron-down");
+    toggle_filter_icon.addClass("fa-chevron-up");
+
+    toggle_filter_icon.addClass("animation-rotation");
+  } else if (filter_list_visible === true) {
+    // OCULTAR
+
+    setTimeout(() => {
+      filter_list_element.removeClass("display-grid");
+      filter_list_element.addClass("display-none");
+    }, 250);
+
+    filter_list_element.addClass("hide-list");
+
+    toggle_filter_icon.addClass("fa-chevron-down");
+    toggle_filter_icon.removeClass("fa-chevron-up");
+
+    toggle_filter_icon.addClass("animation-rotation");
+  }
+
+  setTimeout(() => {
+    toggle_filter_icon.remove("animation-rotation");
+  }, 250);
+}
+
+/**** FUNCION APLICAR FILTRO DE LISTA - GALERIA DE IMAGENES ****/
+
+function aplly_gallery_filter(gallery_filter_button) {
+  let class_selected = "filter-selected";
+  let class_txtselected = ".filter-text-value";
+  let value_selected = gallery_filter_button.html();
+
+  let txt_selected_elem = gallery_filter_button
+    .parent()
+    .prev()
+    .find(class_txtselected);
+
+  $(CLASS_btnitem_gallery_filter).removeClass(class_selected);
+  gallery_filter_button.addClass(class_selected);
+
+  txt_selected_elem.html(value_selected);
+}

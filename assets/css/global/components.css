@@ -239,32 +239,6 @@ select.modern-form-control:open::picker-icon {
   color: inherit;
 }
 
-.gallery-filter {
-  display: grid;
-  grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
-  column-gap: 2rem;
-  align-items: center;
-  text-align: center;
-}
-
-.gallery-filter .filter-text {
-  text-transform: uppercase;
-  font-weight: 400;
-  font-size: 0.8rem;
-}
-
-.gallery-filter .filter-button {
-  text-transform: uppercase;
-  font-weight: 700;
-  font-size: 0.7rem;
-  cursor: pointer;
-}
-
-.gallery-filter .filter-button:hover {
-  color: #ff8200;
-  transition: all 0.5s;
-}
-
 .gallery-image-container:hover img,
 .gallery-image-container:hover .gallery-image-description {
   box-shadow: 0px 0px 4px 1px rgb(255 130 0 / 80%);
@@ -321,6 +295,106 @@ select.modern-form-control:open::picker-icon {
 .gallery-rows-block .gallery-column:nth-child(odd) .gallery-subrow:nth-child(even) .gallery-image-container {
   height: 290px;
 }
+
+/****************************************
+    FILTRO PARA IMAGENES DE GALERIA
+****************************************/
+
+.gallery-filter {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 3rem;
+  align-items: center;
+  text-align: right;
+}
+
+.gallery-filter .filter-text-label {
+  text-transform: uppercase;
+  font-weight: 400;
+  font-size: 0.8rem;
+}
+
+.gallery-filter .filter-text-value {
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  margin-block-start: 1.35rem;
+  margin-inline-start: 0.7rem;
+  text-align: left;
+  display: none;
+}
+
+.gallery-filter .filter-toggle-icon {
+  text-align: center;
+  align-content: center;
+  display: none;
+}
+
+.gallery-filter .filter-button {
+  text-transform: uppercase;
+  font-weight: 700;
+  font-size: 0.7rem;
+  cursor: pointer;
+}
+
+.gallery-filter .filter-button:hover, .gallery-filter .filter-button.filter-selected {
+  color: #ff8200;
+  transition: all 0.5s;
+}
+
+.gallery-filter .filter-selection-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  column-gap: 2rem;
+  align-items: center;
+  text-align: right;
+}
+
+.gallery-filter .filter-selection-details {
+  display: grid;
+  grid-template-columns: 1fr;
+}
+
+/****************************************
+    LATERAL BIG IMAGE SECTION 
+****************************************/
+
+.big-image-lateral {
+  width: 100%;
+  height: 1200px;
+  margin-top: -15.2rem;
+  position: relative;
+  cursor: pointer;
+}
+
+.big-image-lateral img {
+  border-radius: 0rem 0rem 0.55rem 0.55rem;
+  position: absolute;
+  left: 0;
+  top: 0;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  transition: all 0.5s;
+}
+
+/****************************************
+    BLOCK FEATURES ITEMS
+****************************************/
+
+.block-features {
+  display: grid;
+  grid-template-rows: 1fr;
+  grid-template-columns: 60%;
+}
+
+.block-features .block-subtitle {
+  margin-block-start: 0.25rem;
+  margin-block-end: 0.8em;
+}
+
 
 /****************************************
             SECTION BACKGROUND
@@ -612,6 +686,10 @@ select.modern-form-control:open::picker-icon {
 
 .card-member-name h5 {
   font-weight: 400;
+}
+
+.card-member-name h4.uppercase-name {
+  text-transform: uppercase;
 }
 
 /* CARDS PARA MOSTRAR SERVICIOS DE LA EMPRESA */

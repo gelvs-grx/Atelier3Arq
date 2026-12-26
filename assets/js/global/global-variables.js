@@ -32,6 +32,11 @@ var CLASS_proyects_carousel = ".proyects-slider";
 var CLASS_clients_carousel = ".clients-slider";
 var CLASS_custom_carousel = ".custom-slider";
 
+var CLASS_seldetzone_gallery_filter = ".gallery-filter .filter-selection-details";
+var CLASS_togicn_gallery_filter = ".gallery-filter .filter-toggle-icon";
+var CLASS_btnitem_gallery_filter = ".gallery-filter .filter-button";
+var CLASS_txtselected_gallery_filter = ".gallery-filter .filter-text-value";
+
 /*****************************************
     ELEMENTOS DOM CREADOS
 *****************************************/
